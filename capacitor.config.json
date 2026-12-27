@@ -1,0 +1,9 @@
+{
+  "appId": "vn.edu.chambaipro.app",
+  "appName": "ChấmBài Pro",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true,
+    "minWebViewVersion": 60
+  }
+}
